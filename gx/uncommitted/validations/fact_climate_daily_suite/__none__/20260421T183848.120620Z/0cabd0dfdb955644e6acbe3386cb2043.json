@@ -1,0 +1,508 @@
+{
+  "evaluation_parameters": {},
+  "meta": {
+    "active_batch_definition": {
+      "batch_identifiers": {
+        "default_identifier_name": "default_id"
+      },
+      "data_asset_name": "fact_climate_daily",
+      "data_connector_name": "default_runtime_data_connector_name",
+      "datasource_name": "fact_datasource"
+    },
+    "batch_markers": {
+      "ge_load_time": "20260421T183848.125556Z",
+      "pandas_data_fingerprint": "d8a9ccfba10d742e90f6b95682b73111"
+    },
+    "batch_spec": {
+      "data_asset_name": "fact_climate_daily",
+      "path": "data/processed/fact_climate_daily.csv"
+    },
+    "checkpoint_id": null,
+    "checkpoint_name": "fact_climate_daily_checkpoint",
+    "expectation_suite_name": "fact_climate_daily_suite",
+    "great_expectations_version": "0.18.21",
+    "run_id": {
+      "run_name": null,
+      "run_time": "2026-04-21T13:38:48.120620-05:00"
+    },
+    "validation_id": null,
+    "validation_time": "20260421T183848.180063Z"
+  },
+  "results": [
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "city_id"
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "date_id"
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "source_id"
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_be_in_set",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "source_id",
+          "value_set": [
+            1,
+            2
+          ]
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_compound_columns_to_be_unique",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column_list": [
+            "city_id",
+            "date_id",
+            "source_id"
+          ]
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_pair_values_a_to_be_greater_than_b",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column_A": "temperatura_promedio",
+          "column_B": "temperatura_minima",
+          "or_equal": true
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_pair_values_a_to_be_greater_than_b",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column_A": "temperatura_maxima",
+          "column_B": "temperatura_promedio",
+          "or_equal": true
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "temperatura_promedio"
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_be_between",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "temperatura_promedio",
+          "max_value": 60,
+          "min_value": -50,
+          "mostly": 0.98
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "temperatura_minima"
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_be_between",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "temperatura_minima",
+          "max_value": 50,
+          "min_value": -60,
+          "mostly": 0.98
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_not_be_null",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "temperatura_maxima"
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_be_between",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "temperatura_maxima",
+          "max_value": 70,
+          "min_value": -50,
+          "mostly": 0.98
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 0,
+        "missing_percent": 0.0,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_be_between",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "precipitacion",
+          "min_value": 0,
+          "mostly": 0.95
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 50302,
+        "missing_percent": 51.87484530979292,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_be_between",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "velocidad_viento",
+          "min_value": 0,
+          "mostly": 0.95
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 42549,
+        "missing_percent": 43.87942413992245,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    },
+    {
+      "exception_info": {
+        "exception_message": null,
+        "exception_traceback": null,
+        "raised_exception": false
+      },
+      "expectation_config": {
+        "expectation_type": "expect_column_values_to_be_between",
+        "kwargs": {
+          "batch_id": "0cabd0dfdb955644e6acbe3386cb2043",
+          "column": "presion",
+          "max_value": 1100,
+          "min_value": 800,
+          "mostly": 0.9
+        },
+        "meta": {}
+      },
+      "meta": {},
+      "result": {
+        "element_count": 96968,
+        "missing_count": 56466,
+        "missing_percent": 58.23158155267717,
+        "partial_unexpected_counts": [],
+        "partial_unexpected_index_list": [],
+        "partial_unexpected_list": [],
+        "unexpected_count": 0,
+        "unexpected_percent": 0.0,
+        "unexpected_percent_nonmissing": 0.0,
+        "unexpected_percent_total": 0.0
+      },
+      "success": true
+    }
+  ],
+  "statistics": {
+    "evaluated_expectations": 16,
+    "success_percent": 100.0,
+    "successful_expectations": 16,
+    "unsuccessful_expectations": 0
+  },
+  "success": true
+}
